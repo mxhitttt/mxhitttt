@@ -40,13 +40,12 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 </p>
 
 <table align="center">
-<tr>
+<tr>aa
 <td valign="top" width="33%">
 
 **Frontend**
 - JavaScript (ES6+)
 - TypeScript
-- React.js
 - Tailwind CSS
 - Node.js
 
