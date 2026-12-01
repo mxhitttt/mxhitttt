@@ -55,7 +55,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 **Libraries and Concepts*
 - React Router
 - Redux Toolkit / Zustand
-- React Query
 - REST API Integration
 - Responsive and Mobile-First Design
 - Web Accessibility (WCAG)
