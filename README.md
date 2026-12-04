@@ -45,7 +45,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 
 **Frontend**
 - JavaScript (ES6+)
-- TypeScript
 - Tailwind CSS
 
 </td>
