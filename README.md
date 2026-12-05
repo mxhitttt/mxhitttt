@@ -45,7 +45,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 
 **Frontend**
 - JavaScript (ES6+)
-- Tailwind CSS
 
 </td>
 <td valign="top" width="33%">
