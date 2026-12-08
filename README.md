@@ -53,7 +53,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 - Redux Toolkit / Zustand
 - REST API Integration
 - Responsive and Mobile-First Design
-- Web Accessibility (WCAG)
 
 </td>
 <td valign="top" width="33%">
