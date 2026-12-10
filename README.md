@@ -40,7 +40,7 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 </p>
 
 <table align="center">
-<tr>aa
+<tr>
 <td valign="top" width="33%">
 
 **Frontend**
