@@ -62,7 +62,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 - Vite
 
 - Figma
-- Chrome DevTools
 - Postman
 - Vercel and Netlify
 
