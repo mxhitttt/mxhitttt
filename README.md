@@ -56,8 +56,7 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 </td>
 <td valign="top" width="33%">
 
-**Tools**
-- Git and GitHub
+**Tools*
 - Wordpress
 - Vite
 
