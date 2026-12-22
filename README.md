@@ -50,7 +50,6 @@ My focus: pixel-perfect UI, reusable component architecture, Core Web Vitals and
 <td valign="top" width="33%">
 
 **Libraries and Concepts*
-- Redux Toolkit / Zustand
 - REST API Integratio
 
 </td>
